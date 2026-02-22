@@ -9,9 +9,9 @@
 
 ### Personal Information
 - **Name**: DICKY ARDIAN NUGRAHA PUTRA
-- **Title**: IT Support | IT Helpdesk | Technical Support
+- **Title**: IT Support | Technical Support
 - **Location**: Malang, Indonesia
-- **Contact**: +62 878 8218 4644 | kyardianp@gmail.com
+- **Contact**: | kyardianp@gmail.com
 
 ### Experience Summary
 - 5+ years experience in IT troubleshooting
@@ -77,3 +77,4 @@
 - [x] Add hero stats (5+ Years, 1000+ Devices, 2-Hour SLA)
 - [x] Add user profile photo to hero circle
 - [x] Add responsive styles for hero stats on mobile
+
